@@ -4,6 +4,12 @@ Does moving a mobile game's first "gate" from level 30 to level 40 help or hurt 
 
 It hurts. Not by a lot, but the effect on 7-day retention is real: about 0.82 percentage points lower with the later gate, which holds up under both a z-test (p = 0.0016) and a bootstrap. So the call is to leave the gate where it is.
 
+**View the full analysis (rendered):** 
+
+[Notebook 1 - EDA & validity](https://nbviewer.org/github/Rishitav750/ab-test-game-retention/blob/main/notebooks/01_eda_and_validity.ipynb) 
+
+[Notebook 2 - Hypothesis test](https://nbviewer.org/github/Rishitav750/ab-test-game-retention/blob/main/notebooks/02_hypothesis_test.ipynb)
+
 ## The experiment
 
 Cookie Cats is a connect-three puzzle game. Every so often it drops a gate in front of you that forces a wait or an in-app purchase to keep going. The test: leave that first gate at level 30 (control, `gate_30`) or push it back to level 40 (`gate_40`). Players were randomly assigned when they installed. The two metrics are whether they came back the next day and a week later.
